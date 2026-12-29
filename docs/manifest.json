@@ -1,7 +1,7 @@
 {
-  "name": "FlatBill — Lifetime Invoice & Estimate PDF Maker ($19.99 Once)",
+  "name": "FlatBill · Job estimate calculator | Free web preview",
   "short_name": "FlatBill",
-  "description": "Offline invoice & estimate PDF maker for plumbers, handymen, cleaners, and freelancers. 1-tap clone past jobs, clean page-2 before/after photos, 0% Zelle/Venmo payment instructions, and $19.99 lifetime buyout instead of $220/yr subscriptions.",
+  "description": "Change the hours, quantity or rate. Print a two-line estimate while you are still on site. Free web preview · The iOS app was awaiting App Store review on December 29, 2026.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#F7F5F0",

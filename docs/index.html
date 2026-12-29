@@ -1,10 +1,27 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FlatBill — Lifetime Invoice & Estimate PDF Maker (No $200/yr Subscriptions)</title>
-  <style>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FlatBill · Job estimate calculator | Free web preview</title>
+<meta name="description" content="Change the hours, quantity or rate. Print a two-line estimate while you are still on site. Free web preview · The iOS app was awaiting App Store review on December 29, 2026.">
+<link rel="canonical" href="https://a3152557994-ship-it.github.io/flatbill/">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.png">
+<meta property="og:url" content="https://a3152557994-ship-it.github.io/flatbill/">
+<meta property="og:title" content="FlatBill · Job estimate calculator | Free web preview">
+<meta property="og:description" content="Change the hours, quantity or rate. Print a two-line estimate while you are still on site. Free web preview · The iOS app was awaiting App Store review on December 29, 2026.">
+<meta property="og:image" content="https://a3152557994-ship-it.github.io/flatbill/icon.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "FlatBill · Job estimate calculator",
+  "url": "https://a3152557994-ship-it.github.io/flatbill/",
+  "description": "Change the hours, quantity or rate. Print a two-line estimate while you are still on site. Free web preview · The iOS app was awaiting App Store review on December 29, 2026.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web",
+  "isAccessibleForFree": true
+}</script>
+<style>
     :root { --paper:#F7F5F0; --slate:#151C26; --amber:#D96B16; --green:#15803D; --muted:#5B6573; --border:#E5E1D8; }
     * { box-sizing:border-box; margin:0; padding:0; }
     body { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC",sans-serif; background:var(--paper); color:var(--slate); line-height:1.55; }
@@ -39,86 +56,34 @@
     footer { margin-top:42px; text-align:center; font-size:13px; color:var(--muted); }
     footer a { color:var(--slate); margin:0 10px; }
     @media (max-width:600px){ .compare{grid-template-columns:1fr;} .row{grid-template-columns:1fr;} }
-  </style>
-
-  <!-- SEO-AEO-START -->
-  <meta name="description" content="Offline invoice & estimate PDF maker for plumbers, handymen, cleaners, and freelancers. 1-tap clone past jobs, clean page-2 before/after photos, 0% Zelle/Venmo payment instructions, and $19.99 lifetime buyout instead of $220/yr subscriptions." />
-  <link rel="canonical" href="https://a3152557994-ship-it.github.io/flatbill/" />
-  <link rel="manifest" href="./manifest.json" />
-  <meta name="theme-color" content="#D96B16" />
-  <meta name="apple-itunes-app" content="app-id=6839021639" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="FlatBill" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="FlatBill" />
-  <meta property="og:title" content="FlatBill — Lifetime Invoice & Estimate PDF Maker ($19.99 Once)" />
-  <meta property="og:description" content="Offline invoice & estimate PDF maker for plumbers, handymen, cleaners, and freelancers. 1-tap clone past jobs, clean page-2 before/after photos, 0% Zelle/Venmo payment instructions, and $19.99 lifetime buyout instead of $220/yr subscriptions." />
-  <meta property="og:url" content="https://a3152557994-ship-it.github.io/flatbill/" />
-  <meta property="og:image" content="https://a3152557994-ship-it.github.io/flatbill/icon.png" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="FlatBill — Lifetime Invoice & Estimate PDF Maker ($19.99 Once)" />
-  <meta name="twitter:description" content="Offline invoice & estimate PDF maker for plumbers, handymen, cleaners, and freelancers. 1-tap clone past jobs, clean page-2 before/after photos, 0% Zelle/Venmo payment instructions, and $19.99 lifetime buyout instead of $220/yr subscriptions." />
-  <meta name="twitter:image" content="https://a3152557994-ship-it.github.io/flatbill/icon.png" />
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "SoftwareApplication",
-      "name": "FlatBill — Lifetime Invoice & Estimate PDF Maker ($19.99 Once)",
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "iOS 17.0+, iPadOS 17.0+",
-      "url": "https://a3152557994-ship-it.github.io/flatbill/",
-      "image": "https://a3152557994-ship-it.github.io/flatbill/icon.png",
-      "downloadUrl": "https://apps.apple.com/us/app/id6839021639",
-      "description": "Offline invoice & estimate PDF maker for plumbers, handymen, cleaners, and freelancers. 1-tap clone past jobs, clean page-2 before/after photos, 0% Zelle/Venmo payment instructions, and $19.99 lifetime buyout instead of $220/yr subscriptions.",
-      "author": {
-        "@type": "Person",
-        "name": "Yang He"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Does FlatBill charge monthly subscription fees or take a cut of my client payments?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No! FlatBill never touches your money (0% card/ACH fees — list your own Zelle, Venmo, CashApp, Check, or bank details directly on the PDF) and offers a one-time Lifetime Pro buyout instead of $220+/yr rent."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does FlatBill work offline in basements or rural job sites?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, 100% offline. Client directories, item templates, signatures, and vector PDF generation run locally on your iPhone or iPad with zero account login required."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will attached before-and-after job photos mess up my invoice table?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Never. FlatBill automatically places job photos with captions onto a clean Page-2 Photo Addendum so Page 1 stays crisp and professional."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-  <!-- SEO-AEO-END -->
-</head>
-<body>
-  <div class="wrap">
-    <header>
+  header{margin:0 0 20px;flex-wrap:wrap}.nav{flex-wrap:wrap;gap:15px}
+:focus-visible{outline:3px solid #3386ec;outline-offset:3px}
+.hero{padding:26px 18px 22px;margin-bottom:18px}.pill{margin-bottom:13px}
+.hero h1{font-size:clamp(27px,4.9vw,41px);max-width:680px;margin:0 auto 12px}
+.hero p{margin-bottom:15px}.cta{padding:12px 20px;background:white;color:#111e34}
+.calc{margin:0 0 20px;scroll-margin-top:12px}
+.calc p,.note{color:#515d70;font-size:14px;margin:6px 0 16px}
+.calc h2,.card h2{font-size:20px;margin:0 0 8px}
+.edit{display:grid;gap:12px;margin:14px 0;grid-template-columns:repeat(auto-fit,minmax(min(184px,100%),1fr))}
+.line{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr)}
+label{display:flex;flex-direction:column;gap:6px;font-weight:650;font-size:13px;color:#39455b;line-height:1.4;min-width:0}
+input,select{padding:11px;color:#162039;border:1px solid #b3bdc7;border-radius:10px;font-variant-numeric:tabular-nums;width:100%;font:inherit;background:#fbfcff;font-size:16px;min-width:0}
+input:invalid{border-color:#af2428}
+#detail{font-size:15px;line-height:1.6;white-space:pre-line;margin:20px 0 12px;overflow-wrap:anywhere;color:#324159}
+#total{display:block;color:white;background:#162034;padding:16px 18px;font-size:clamp(18px,3.2vw,24px);font-weight:750;border-radius:14px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.actions a,.actions button,footer a{display:inline-block;min-height:42px;line-height:1.5;text-decoration:underline;text-underline-offset:3px;color:inherit;font-size:15px;padding:9px 0}
+.actions button{padding:9px 16px;font-weight:650;text-decoration:none;border:1px solid #b3bdc7;cursor:pointer;border-radius:10px;background:white}
+.actions button:first-child{color:white;background:#192841;border-color:transparent}.actions button:disabled{opacity:.5;cursor:default}
+.card{margin:16px 0}.card a{color:inherit;text-underline-offset:4px}
+.card p{margin-bottom:10px}.card p:last-child{margin-bottom:0}
+.wrap{padding:22px max(13px,3.2vw) 42px;max-width:990px}
+@media(max-width:550px){.wrap{padding:16px 13px 34px}header{gap:13px}.nav{font-size:13px}.brand span{font-size:12px}.calc,.card{padding:17px 14px}
+.line{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.line label:first-child{grid-column:1/-1}
+.calc h2{font-size:19px}}
+@media print{header nav,.hero,.card,.actions,footer,.edit,.note,.calc .intro{display:none!important}body{background:#fff!important}.wrap,.calc{padding:0;margin:0;border:0}#total{color:black;background:none;padding:0}#detail{font-size:14pt}header{margin-bottom:15px}.calc::after{content:"Illustrative estimate in USD. Check your inputs and applicable rates before relying on it.";display:block;margin-top:24px;font-size:11pt;color:#42454b}}
+</style></head>
+<body><div class="wrap"><header>
       <a class="brand" href="./">
         <img src="icon.png" alt="FlatBill Icon" />
         <div>
@@ -132,119 +97,72 @@
         <a href="support.html">Support</a>
       </nav>
     </header>
-
-    <section class="hero">
-      <div class="pill">Zero Login • 100% Offline • 0% Card Fees</div>
-      <h1>Stop Renting Your Invoice App for $220/Year.</h1>
-      <p>Built for plumbers, handymen, cleaners, landscapers, and freelancers who get paid by Zelle, Venmo, Cash, or Check—and just want crisp branded PDF quotes & invoices right from the job site.</p>
-      <div class="compare">
-        <div class="cbox">
-          <small>Typical Invoice Subscriptions</small>
-          <b class="strike">$200–$360 / yr</b>
-          <div style="font-size:12px;color:rgba(255,255,255,.65);margin-top:4px">Weekly $8–$9 traps & forced accounts</div>
-        </div>
-        <div class="cbox win">
-          <small style="color:#FFAD66">FlatBill Lifetime Pro</small>
-          <b>$19.99 Once</b>
-          <div style="font-size:12px;color:rgba(255,255,255,.85);margin-top:4px">Free 3 PDFs/mo • Own forever</div>
-        </div>
-      </div>
-      <a class="cta" href="https://apps.apple.com/us/app/id6839021639">Get FlatBill on the App Store</a>
-    </section>
-
-    <section class="grid">
-      <div class="card">
-        <h3>⚡ 1-Tap Clone & Swap Client</h3>
-        <p>Repeat the same trade jobs every week? Duplicate any past estimate or invoice, swap the client name in one tap, and send in under 15 seconds.</p>
-      </div>
-      <div class="card">
-        <h3>📸 Clean Page-2 Job Photos</h3>
-        <p>Attach before & after work photos with captions. FlatBill automatically places them on a clean photo addendum page—never overlapping your line items.</p>
-      </div>
-      <div class="card">
-        <h3>✍️ On-Site Signature & Paid Stamp</h3>
-        <p>Convert an approved estimate into an invoice in one tap, capture finger sign-off right on your iPhone, and stamp PAID receipts with 0% payment fees.</p>
-      </div>
-      <div class="card">
-        <h3>🔒 Offline Data Sovereignty</h3>
-        <p>Works in basements and rural sites with zero signal. Your client list and invoices stay strictly on your device with 1-tap JSON backup & CSV tax export.</p>
-      </div>
-    </section>
-
-    <section class="calc">
-      <h2>Quick Job Estimate Calculator (Try It Live)</h2>
-      <div class="row">
-        <input id="n1" value="Quarter-Turn Brass Shutoff Valve Kit" />
-        <input id="q1" type="number" value="1" min="0" step="0.5" oninput="calc()" />
-        <input id="p1" type="number" value="145" min="0" step="5" oninput="calc()" />
-      </div>
-      <div class="row">
-        <input id="n2" value="Skilled Installation Labor (hrs)" />
-        <input id="q2" type="number" value="2.5" min="0" step="0.5" oninput="calc()" />
-        <input id="p2" type="number" value="110" min="0" step="5" oninput="calc()" />
-      </div>
-      <div class="totalbar">
-        <span>Estimated Job Total (w/ 8.25% Tax)</span>
-        <span id="out" style="color:var(--amber)">$454.65</span>
-      </div>
-    </section>
-
-    
-  <!-- FAQ-PORTFOLIO-START -->
-  <section style="margin-top:28px;padding:18px 20px;border-radius:18px;border:1px solid rgba(128,128,128,0.22);background:rgba(128,128,128,0.04);text-align:left;">
-    <h2 style="font-size:16px;font-weight:800;margin-bottom:8px;">常见问题 · FAQ</h2>
-    <details style="padding:10px 0;border-bottom:1px solid rgba(128,128,128,0.18);"><summary style="cursor:pointer;font-weight:700;font-size:14px;">Does FlatBill charge monthly subscription fees or take a cut of my client payments?</summary><p style="margin-top:6px;font-size:13px;opacity:0.85;">No! FlatBill never touches your money (0% card/ACH fees — list your own Zelle, Venmo, CashApp, Check, or bank details directly on the PDF) and offers a one-time Lifetime Pro buyout instead of $220+/yr rent.</p></details>
-    <details style="padding:10px 0;border-bottom:1px solid rgba(128,128,128,0.18);"><summary style="cursor:pointer;font-weight:700;font-size:14px;">Does FlatBill work offline in basements or rural job sites?</summary><p style="margin-top:6px;font-size:13px;opacity:0.85;">Yes, 100% offline. Client directories, item templates, signatures, and vector PDF generation run locally on your iPhone or iPad with zero account login required.</p></details>
-    <details style="padding:10px 0;border-bottom:1px solid rgba(128,128,128,0.18);"><summary style="cursor:pointer;font-weight:700;font-size:14px;">Will attached before-and-after job photos mess up my invoice table?</summary><p style="margin-top:6px;font-size:13px;opacity:0.85;">Never. FlatBill automatically places job photos with captions onto a clean Page-2 Photo Addendum so Page 1 stays crisp and professional.</p></details>
-  </section>
-
-  <section id="studio-portfolio" style="margin-top:28px;padding:18px 20px;border-radius:18px;border:1px solid rgba(128,128,128,0.22);background:rgba(128,128,128,0.06);text-align:left;">
-    <div style="font-size:12px;font-weight:800;letter-spacing:0.5px;opacity:0.75;margin-bottom:10px;">✨ STUDIO AD-FREE OFFLINE APPS · 同作者 0 广告纯本地精品工具矩阵</div>
-    <div style="display:flex;flex-wrap:wrap;gap:8px;font-size:12.5px;font-weight:700;">
-      <a href="https://a3152557994-ship-it.github.io/purescan/" style="padding:6px 11px;border-radius:999px;border:1px solid rgba(128,128,128,0.25);text-decoration:none;color:inherit;">🔍 配料照妖镜 PureScan</a>
-      <a href="https://a3152557994-ship-it.github.io/clean-shield/" style="padding:6px 11px;border-radius:999px;border:1px solid rgba(128,128,128,0.25);text-decoration:none;color:inherit;">🛡️ 净盾 CleanShield</a>
-      <a href="https://a3152557994-ship-it.github.io/cupsnap/" style="padding:6px 11px;border-radius:999px;border:1px solid rgba(128,128,128,0.25);text-decoration:none;color:inherit;">🧋 贴一杯 CupSnap</a>
-      <a href="https://a3152557994-ship-it.github.io/waitcam/" style="padding:6px 11px;border-radius:999px;border:1px solid rgba(128,128,128,0.25);text-decoration:none;color:inherit;">🎞️ 等片相机 WaitCam</a>
-      <a href="https://a3152557994-ship-it.github.io/flatbill/" style="padding:6px 11px;border-radius:999px;border:1px solid rgba(128,128,128,0.25);text-decoration:none;color:inherit;">🧾 FlatBill Invoice</a>
-      <a href="https://a3152557994-ship-it.github.io/miledeck/" style="padding:6px 11px;border-radius:999px;border:1px solid rgba(128,128,128,0.25);text-decoration:none;color:inherit;">🚗 MileDeck IRS Log</a>
-      <a href="https://a3152557994-ship-it.github.io/flatshift/" style="padding:6px 11px;border-radius:999px;border:1px solid rgba(128,128,128,0.25);text-decoration:none;color:inherit;">🗓️ FlatShift Pay</a>
-      <a href="https://a3152557994-ship-it.github.io/opc-tools/" style="padding:6px 11px;border-radius:999px;border:1px solid rgba(128,128,128,0.25);text-decoration:none;color:inherit;">🧰 16合1 在线微工具总站 →</a>
-    </div>
-  </section>
-
-  <!-- FAQ-PORTFOLIO-END -->
-
-  <!-- VS-COMPARE-START -->
-  <section style="max-width:960px;margin:20px auto;padding:18px 20px;border-radius:16px;border:1px solid rgba(128,128,128,0.22);font-family:-apple-system,BlinkMacSystemFont,sans-serif;">
-    <h2 style="font-size:17px;margin:0 0 10px;">Compare No-Subscription Alternatives</h2>
-    <div style="display:flex;flex-wrap:wrap;gap:8px;font-size:13px;">
-      <a href="./vs-invoice-simple.html" style="padding:6px 11px;border-radius:999px;border:1px solid rgba(128,128,128,0.28);text-decoration:none;color:inherit;font-weight:600;">⚡ FlatBill vs Invoice Simple</a>
-      <a href="./vs-invoice2go.html" style="padding:6px 11px;border-radius:999px;border:1px solid rgba(128,128,128,0.28);text-decoration:none;color:inherit;font-weight:600;">⚡ FlatBill vs Invoice2go</a>
-      <a href="./vs-joist.html" style="padding:6px 11px;border-radius:999px;border:1px solid rgba(128,128,128,0.28);text-decoration:none;color:inherit;font-weight:600;">⚡ FlatBill vs Joist</a>
-    </div>
-  </section>
-  <!-- VS-COMPARE-END -->
-
-
-
-
-
-
-  <footer>
-      <p>© 2026 Yang He · FlatBill Invoice & Estimate Maker</p>
-      <p style="margin-top:8px">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use (EULA)</a>
-        <a href="support.html">Support</a>
-      </p>
-    </footer>
-  </div>
-  <script>
-    function calc(){
-      const s = (parseFloat(q1.value)||0)*(parseFloat(p1.value)||0) + (parseFloat(q2.value)||0)*(parseFloat(p2.value)||0);
-      out.textContent = '$' + (s * 1.0825).toFixed(2);
-    }
-    calc();
-  </script>
-</body>
-</html>
+<main><section class="hero">
+  <div class="pill">Free web preview · No sign-in</div>
+  <h1>What will parts and labor cost together?</h1><p>Change the hours, quantity or rate. Print a two-line estimate while you are still on site.</p>
+  <a class="cta" href="#demo">Try the calculator</a>
+</section>
+<form id="demo" class="calc" autocomplete="off" onsubmit="return false"><h2>Job estimate · USD</h2><p class="intro">Change the example values. The calculation stays in this tab.</p><div class="edit line"><label>Item 1<input type="text" id="n1" value="Valve kit" maxlength="90"></label><label>Quantity<input type="number" id="q1" min="0" max="10000" step=".01" inputmode="decimal" required value="1"></label><label>Unit price ($)<input type="number" id="p1" min="0" max="100000" step=".01" inputmode="decimal" required value="145"></label></div>
+<div class="edit line"><label>Item 2<input type="text" id="n2" value="Labor (hours)" maxlength="90"></label><label>Quantity<input type="number" id="q2" min="0" max="10000" step=".01" inputmode="decimal" required value="2.5"></label><label>Unit price ($)<input type="number" id="p2" min="0" max="100000" step=".01" inputmode="decimal" required value="110"></label></div>
+<div class="edit"><label>Tax on both lines (%)<input type="number" id="tax" min="0" max="100" step=".01" inputmode="decimal" required value="0"></label></div><div id="detail"></div><output id="total" aria-live="polite"></output><div class="actions"><button id="print" type="button" disabled>Print or save PDF</button><button id="restoreSample" type="button">Reset example</button></div><p class="note">Use the same rate only if it applies to both items. Set tax to zero for a pre-tax total. This example does not determine your tax obligations or take a payment.</p></form>
+<section id="plans" class="card">
+<h2>FlatBill for iOS</h2>
+<p><strong>Free web preview · The iOS app was awaiting App Store review on December 29, 2026.</strong></p><p>The planned iOS app turns estimates into invoices and lets you attach job photos. This web preview only calculates and prints the estimate.</p><p>Planned US pricing · $2.99 monthly, $9.99 yearly, or $19.99 once for Pro lifetime. The annual plan is configured for a three-day trial for eligible users. Subscriptions renew automatically unless canceled. Check the local offer in the App Store before subscribing. No purchase is made here.</p>
+<div class="actions"><a href="./support.html">Product support</a></div>
+</section>
+<section class="card"><h2>Compare the work, then the cost</h2>
+<p>Enter your own annual spend, including zero if you already use a free tool.</p>
+<div class="actions"><a href="./vs-invoice-simple.html">FlatBill vs Invoice Simple</a> <a href="./vs-invoice2go.html">FlatBill vs Invoice2go</a> <a href="./vs-joist.html">FlatBill vs Joist</a> </div></section></main>
+<aside id="studio-portfolio" class="card"><h2>Other tools from this studio</h2>
+<div class="actions"><a href="https://a3152557994-ship-it.github.io/flatshift/">Shift pay</a> <a href="https://a3152557994-ship-it.github.io/clean-shield/">Photo location cleanup</a> <a href="https://a3152557994-ship-it.github.io/purescan/">Ingredient label check</a> <a href="https://a3152557994-ship-it.github.io/waitcam/">Film camera</a> <a href="https://a3152557994-ship-it.github.io/cupsnap/">CupSnap</a> <a href="https://a3152557994-ship-it.github.io/opc-tools/">All tools</a> </div></aside><footer>© 2026 Yang He · FlatBill<p><a href="./privacy.html">Privacy</a><a href="./terms.html">Terms</a><a href="./support.html">Support</a></p></footer></div>
+<script>
+'use strict';
+const by=id=>document.getElementById(id), form=by('demo');
+const dollars=c=>'$'+(c/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const input=id=>by(id).valueAsNumber, cash=id=>Math.round(100*input(id));
+function result(label,amount,lines){
+ by('total').textContent=label+'  '+dollars(amount);
+ by('detail').textContent=lines.join('\n');
+ by('print').disabled=false;
+}
+function invalid(text){
+ by('total').textContent=text;
+ by('detail').textContent='';
+ by('print').disabled=true;
+}
+function calc(){
+ const bad=form.querySelector('input:invalid');
+ if (bad)return invalid('Check '+bad.labels[0].innerText.trim().toLowerCase()+'. '+bad.validationMessage);
+ const tax=input('tax');
+ if(by('p1')){
+   const notes=[];let net=0;
+   for(const i of [1,2]){
+     const units=input('q'+i),price=cash('p'+i),cents=Math.round(Math.round(units*100)*price/100);
+     net+=cents;
+     if(units>0)notes.push((by('n'+i).value.trim()||'Item '+i)+' · '+units+' × '+dollars(price)+' = '+dollars(cents));
+   }
+   const added=Math.round(net*Math.round(tax*100)/10000);
+   result('Estimated total',net+added,[...notes,'Subtotal '+dollars(net)+' · Tax at '+tax+'% on both lines '+dollars(added)]);
+   return;
+ }
+ const minutes=Math.round(input('hrs')*60)-input('brk'),count=input('shifts');
+ if(minutes<0)return invalid('The unpaid break exceeds the shift length.');
+ const base=cash('rate'),extra=cash('diff'),daily=by('policy').value==='daily';
+ const more=daily?Math.max(0,Math.min(240,minutes-480)):0,late=daily?Math.max(0,minutes-720):0;
+ const basic=minutes-more-late;
+ const regular=Math.round(basic*base/60)*count;
+ const ot=Math.round(more*base*3/120)*count+Math.round(late*base*2/60)*count;
+ const differential=Math.round(minutes*extra/60)*count;
+ const gross=regular+ot+differential,held=Math.round(gross*Math.round(tax*100)/10000);
+ result('After estimated withholding',gross-held,[
+  count+' × '+input('hrs')+'h with a '+input('brk')+' min break each · '+(minutes*count/60).toFixed(2)+' paid hours',
+  'Base rate '+dollars(base)+'/h · '+(daily?'1.5× after 8h, 2× after 12h each shift':'No overtime multiplier'),
+  'Regular pay '+dollars(regular)+' · Overtime pay '+dollars(ot)+' · Differential '+dollars(extra)+'/h = '+dollars(differential),
+  'Gross '+dollars(gross)+' · Withheld at '+tax+'% '+dollars(held)]);
+}
+form.addEventListener('input',calc);
+form.addEventListener('submit',e=>e.preventDefault());
+by('restoreSample').onclick=()=>{form.reset();calc()};
+by('print').onclick=()=>{calc();if(!by('print').disabled)window.print()};
+calc();
+</script></body></html>
